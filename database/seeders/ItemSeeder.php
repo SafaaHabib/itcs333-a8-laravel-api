@@ -7,9 +7,34 @@ use Illuminate\Database\Seeder;
 
 class ItemSeeder extends Seeder
 {
-    // TODO: seed at least 5 items (used by the autograder).
     public function run(): void
     {
-        //
+        Item::insert([
+            [
+                'name' => 'Laptop',
+                'price' => 450.00,
+                'stock' => 10,
+            ],
+            [
+                'name' => 'Mouse',
+                'price' => 15.50,
+                'stock' => 25,
+            ],
+            [
+                'name' => 'Keyboard',
+                'price' => 30.00,
+                'stock' => 20,
+            ],
+            [
+                'name' => 'Monitor',
+                'price' => 180.00,
+                'stock' => 8,
+            ],
+            [
+                'name' => 'Headphones',
+                'price' => 45.00,
+                'stock' => 15,
+            ],
+        ]);
     }
 }
